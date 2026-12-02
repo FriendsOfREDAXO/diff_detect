@@ -7,7 +7,7 @@
         "laminas/laminas-feed": "^2",
         "mkalkbrenner/php-htmldiff-advanced": "^0.0.8",
         "ezyang/htmlpurifier": "*",
-        "symfony/http-client": "^7.3"
+        "symfony/http-client": "^8.2"
     },
     "replace": {
         "psr/container": "*",
